@@ -1,0 +1,51 @@
+truth,severity,prediction_metrology_only,prediction_with_fdc
+cold TMA ampoule (under-dose),0.91,cold TMA ampoule (under-dose),cold TMA ampoule (under-dose)
+cold TMA ampoule (under-dose),1.13,cold TMA ampoule (under-dose),cold TMA ampoule (under-dose)
+cold TMA ampoule (under-dose),1.05,slow ALD valve (short effective pulse),unknown
+cold TMA ampoule (under-dose),0.54,no fault detected,cold TMA ampoule (under-dose)
+cold TMA ampoule (under-dose),0.42,no fault detected,cold TMA ampoule (under-dose)
+cold TMA ampoule (under-dose),0.71,slow ALD valve (short effective pulse),cold TMA ampoule (under-dose)
+cold TMA ampoule (under-dose),0.95,cold TMA ampoule (under-dose),cold TMA ampoule (under-dose)
+cold TMA ampoule (under-dose),0.65,slow ALD valve (short effective pulse),cold TMA ampoule (under-dose)
+cold TMA ampoule (under-dose),0.86,cold TMA ampoule (under-dose),cold TMA ampoule (under-dose)
+cold TMA ampoule (under-dose),1.11,cold TMA ampoule (under-dose),cold TMA ampoule (under-dose)
+slow ALD valve (short effective pulse),1.03,slow ALD valve (short effective pulse),unknown
+slow ALD valve (short effective pulse),0.52,no fault detected,slow ALD valve (short effective pulse)
+slow ALD valve (short effective pulse),0.72,no fault detected,slow ALD valve (short effective pulse)
+slow ALD valve (short effective pulse),0.94,degraded pump (slow purge),slow ALD valve (short effective pulse)
+slow ALD valve (short effective pulse),0.9,cold TMA ampoule (under-dose),slow ALD valve (short effective pulse)
+slow ALD valve (short effective pulse),1.2,cold TMA ampoule (under-dose),slow ALD valve (short effective pulse)
+slow ALD valve (short effective pulse),0.82,no fault detected,no fault detected
+slow ALD valve (short effective pulse),1.15,cold TMA ampoule (under-dose),slow ALD valve (short effective pulse)
+slow ALD valve (short effective pulse),0.41,no fault detected,slow ALD valve (short effective pulse)
+slow ALD valve (short effective pulse),1.18,cold TMA ampoule (under-dose),slow ALD valve (short effective pulse)
+degraded pump (slow purge),1.04,degraded pump (slow purge),degraded pump (slow purge)
+degraded pump (slow purge),1.14,degraded pump (slow purge),degraded pump (slow purge)
+degraded pump (slow purge),0.98,degraded pump (slow purge),degraded pump (slow purge)
+degraded pump (slow purge),0.45,no fault detected,degraded pump (slow purge)
+degraded pump (slow purge),1.17,degraded pump (slow purge),degraded pump (slow purge)
+degraded pump (slow purge),0.58,no fault detected,degraded pump (slow purge)
+degraded pump (slow purge),0.85,degraded pump (slow purge),degraded pump (slow purge)
+degraded pump (slow purge),1.17,degraded pump (slow purge),degraded pump (slow purge)
+degraded pump (slow purge),0.52,no fault detected,degraded pump (slow purge)
+degraded pump (slow purge),0.73,no fault detected,degraded pump (slow purge)
+edge heater zone drift,0.92,edge heater zone drift,edge heater zone drift
+edge heater zone drift,1.09,edge heater zone drift,edge heater zone drift
+edge heater zone drift,1.18,edge heater zone drift,edge heater zone drift
+edge heater zone drift,1.11,edge heater zone drift,edge heater zone drift
+edge heater zone drift,0.55,edge heater zone drift,edge heater zone drift
+edge heater zone drift,1.14,edge heater zone drift,edge heater zone drift
+edge heater zone drift,0.94,edge heater zone drift,edge heater zone drift
+edge heater zone drift,0.85,edge heater zone drift,edge heater zone drift
+edge heater zone drift,0.47,edge heater zone drift,edge heater zone drift
+edge heater zone drift,1.18,edge heater zone drift,edge heater zone drift
+no fault detected,0.0,no fault detected,no fault detected
+no fault detected,0.0,no fault detected,no fault detected
+no fault detected,0.0,no fault detected,no fault detected
+no fault detected,0.0,no fault detected,no fault detected
+no fault detected,0.0,no fault detected,no fault detected
+no fault detected,0.0,no fault detected,no fault detected
+no fault detected,0.0,no fault detected,no fault detected
+no fault detected,0.0,no fault detected,no fault detected
+no fault detected,0.0,no fault detected,no fault detected
+no fault detected,0.0,unknown,no fault detected
